@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible problem in ForgeCut.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not upload private or sensitive media."
+  - type: input
+    id: version
+    attributes: { label: ForgeCut version }
+  - type: input
+    id: browser
+    attributes: { label: Browser and version }
+  - type: input
+    id: os
+    attributes: { label: Operating system and device }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: Expected behavior }
+  - type: textarea
+    id: actual
+    attributes: { label: Actual behavior }
+    validations: { required: true }
+  - type: textarea
+    id: logs
+    attributes: { label: Logs, errors, or public screenshots/video }
