@@ -8,11 +8,11 @@ ForgeCut is a browser-based video editor built with modern web technologies. It 
 
 ## Links
 
-- Official ForgeCut: `https://YOUR-FORGECUT-DOMAIN` *(replace before publishing)*
-- [Source code](https://github.com/YOUR-GITHUB-ORG/ForgeCut) *(replace `YOUR-GITHUB-ORG`)*
+- Official ForgeCut: `https://forgecut.netlify.app
+- [Source code](https://github.com/THeglobalnexus/ForgeCut) 
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
-- [Discussions](https://github.com/YOUR-GITHUB-ORG/ForgeCut/discussions) *(enable and replace organization)*
+- [Discussions](https://github.com/THeglobalnexus/ForgeCut/discussions) 
 
 ## Features
 
